@@ -1,4 +1,4 @@
-# Karen's Diner — Business Analytics Case Study
+# Business Analytics Case Study of Karen's Diner
 
 **Can a novelty-based business survive long-term?**  
 
@@ -31,36 +31,40 @@ I applied a mix of **business analysis and statistical modelling** to test this 
 
 ## Key Findings  
 
-### Inflation Impact  
-![Inflation Impact](./assets/hospitality_inflation.png)  
-*Rising input costs eroded margins in hospitality.*  
 
 ### Consumer Behaviour  
-![Dine-In vs Takeaway](./assets/consumer_behaviour.png)  
+<img width="1600" height="1000" alt="consumer_behaviour" src="https://github.com/user-attachments/assets/33e8d14c-72dc-4692-a8af-97c03d5d27cb" />
+
 *Takeaway/delivery growth reduced the advantage of dine-in novelty.*  
 
 ### Novelty Lifecycle  
-![Novelty Lifecycle](./assets/novelty_curve.png)  
+<img width="1600" height="1000" alt="novelty_curve" src="https://github.com/user-attachments/assets/50a55831-7e29-4868-a822-880f62b8520c" />
+
 *Interest peaked in early hype but declined rapidly.*  
 
 ### Regression Analysis  
-![Regression Coefficients](./assets/regression_coeffs.png)  
+<img width="1200" height="800" alt="regression_coeffs" src="https://github.com/user-attachments/assets/dffb9e69-56fc-45ea-ab21-cc35969628e0" />
+
 *Food quality was the strongest driver of repeat visits; higher prices discouraged loyalty.*  
 
 ### Time-Series Forecast  
-![Time Series Forecast](./assets/time_series_forecast.png)  
+<img width="1600" height="1000" alt="time_series_forecast" src="https://github.com/user-attachments/assets/cc0d59a3-9c98-4e36-8bdd-0074ed3f56fc" />
+
 *Foot traffic showed a downward trend after initial hype.*  
 
-### Demand Forecasting  
-![Demand Forecasting](./assets/demand_forecasting.png)  
+### Demand Forecasting   
+<img width="1200" height="800" alt="demand_forecasting" src="https://github.com/user-attachments/assets/3b5631e9-ace8-4a18-98d3-5856e8255462" />
+
 *Customers were highly price-sensitive — small price increases reduced demand.*  
 
 ### Sentiment Analysis  
-![Sentiment Analysis](./assets/sentiment_analysis.png)  
+<img width="1200" height="800" alt="sentiment_analysis" src="https://github.com/user-attachments/assets/9eae7270-ba70-4e4a-9651-c23ace2ca8b4" />
+
 *Negative reviews about food and price outweighed the fun factor.*  
 
 ### Trend Analysis  
-![Trend Analysis](./assets/trend_analysis.png)  
+<img width="1400" height="800" alt="trend_analysis" src="https://github.com/user-attachments/assets/d895e9b6-8569-4ca0-81ef-a76888407aa5" />
+
 *Search interest dropped within 2–3 years, confirming novelty fatigue.*  
 
 ---
